@@ -1,3 +1,5 @@
+建议先去 [issue](https://github.com/lingfengsan/MillionHero/issues) 查找自己的问题
+
 1. 如果你对环境安装和操作步骤不熟悉？
     - [Android 和 iOS 操作步骤](https://github.com/wangshub/wechat_jump_game/wiki/Android-%E5%92%8C-iOS-%E6%93%8D%E4%BD%9C%E6%AD%A5%E9%AA%A4)
 
