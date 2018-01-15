@@ -14,7 +14,7 @@
     - 小米设备除了 USB 调试，还要打开底下的 USB 调试（安全）
     - USB 可能要设置成 MTP 模式
 2. TessOCR识别需要的tessdata文件，[下载请点击](http://url.cn/5nahQml)，下载后放在/src/main/resource目录下
-
+3. 设置resouce目录为resouce，右键目录->Mark Directory as->Resources Root
 ### 操作步骤
 
 1. 安卓手机打开 USB 调试，设置 > 开发者选项 > USB 调试
