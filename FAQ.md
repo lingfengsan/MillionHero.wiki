@@ -9,3 +9,7 @@
 3. 小米设备程序运行正常，但没反应？
    - 除了 USB 调试，还要打开底下的 USB 调试（安全）
    - USB 可能要设置成 MTP 模式
+4. MAC中的TessOCR环境问题
+   - https://github.com/lingfengsan/MillionHero/issues/4
+   - https://github.com/nguyenq/tess4j/issues/26
+   - 希望以上两个能帮助到你，如果解决了，希望你能去第一个链接回答，万分感谢
