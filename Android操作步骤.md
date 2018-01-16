@@ -1,7 +1,7 @@
 ## 安卓手机操作步骤
 
 ### 如果您仅仅想使用的话按照以下步骤来
-1.  下载jar包[下载请点击](http://url.cn/5nahQml)
+1.  下载jar包[下载请点击](http://url.cn/5A5vK1h)
 2.  然后打开cmd 输入 
     -  `java -jar [jar包所在目录]`
     -  比如 `java -jar J:\jar\hero-1.0-SNAPSHOT.jar`
