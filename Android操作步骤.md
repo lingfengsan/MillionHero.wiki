@@ -1,3 +1,4 @@
+## 如果有问题的话请先移步[FAQ](https://github.com/lingfengsan/MillionHero/wiki/FAQ),若仍不能解决请前往[issue](https://github.com/lingfengsan/MillionHero/issues)提问
 ## 安卓手机操作步骤
 
 ### 如果您仅仅想使用的话按照以下步骤来
