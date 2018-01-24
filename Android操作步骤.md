@@ -8,7 +8,7 @@
 2.  然后打开cmd 输入 
     -  `java -jar [jar包所在目录]`
     -  比如 `java -jar J:\jar\hero-1.0-SNAPSHOT.jar`
-3.  设置好adb环境，如果您没有经验的话看4，有的话设置后看5
+3.  设置好adb环境,没有经验的话看4，有的话设置后看5
 4.  详细请看下一段落中的步骤1
 5.  设置图片存放文件夹，保证文件夹存在
 6.  选择OCR方式，默认TessOCR
@@ -18,8 +18,11 @@
 10.  完成，等待下一题出现后点击获取答案即可
 ### 如果您想要开发的话，请按照以下步骤
 ### 手动配置 adb 到环境变量中
-1. 如果你是 Android + Windows，请参考下面的配置：
-    - adb下载[下载请点击](http://url.cn/5nahQml)，下载后放在/src/main/resource目录下，也可放在其他目录下，但需要配置adb_path
+1. 如果你是 Android ，请参考下面的配置：
+    - adb下载[下载请点击](http://url.cn/5nahQml)，
+    - adb配置
+      - windows 解压出来的路径+\adb 如 'D:\adb\adb'
+      - MAC   解压出来的路径+/adb  如 '/home/adb/adb'
     - 安装完后插入安卓设备且安卓已打开 USB 调试模式，终端输入 `adb devices` ，显示如下表明设备已连接
     ```
     List of devices attached
@@ -31,6 +34,7 @@
     - 手机连接后可能没有驱动，作者比较懒，直接用的驱动精灵安装的
 2. TessOCR识别需要的tessdata文件，[下载请点击](http://url.cn/5nahQml)，下载后放在/src/main/resource目录下
 3. 设置resouce目录为resouce，右键目录->Mark Directory as->Resources Root
+
 ### 如果您需要使用百度OCR请更换为自己的APPID/AK/SK
 1. 获取地址 [百度OCR](https://console.bce.baidu.com/ai/?_=1516027251024#/ai/ocr/app/list)
 2. 创建一个应用，然后打开该应用就可以看到属于你自己的AppID、API Key、Secret Key
