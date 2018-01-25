@@ -37,8 +37,10 @@
 ### 如果您需要使用百度OCR请更换为自己的APPID/AK/SK
 1. 获取地址 [百度OCR](https://console.bce.baidu.com/ai/?_=1516027251024#/ai/ocr/app/list)
 2. 创建一个应用，然后打开该应用就可以看到属于你自己的AppID、API Key、Secret Key
-3. 更改\MillionHero\src\main\java\ocr\impl\BaiDuOCR.java里面的AppID、API Key、Secret Key
 
+### 如果您需要使用百度Nlp请更换为自己的APPID/AK/SK
+1. 获取地址 [百度NLP](https://console.bce.baidu.com/ai/?_=1516027251024#/ai/ocr/app/list)
+2. 创建一个应用，然后打开该应用就可以看到属于你自己的AppID、API Key、Secret Key
 ### 操作步骤
 
 1. 安卓手机打开 USB 调试，设置 > 开发者选项 > USB 调试
